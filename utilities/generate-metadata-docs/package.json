@@ -24,7 +24,7 @@
     "nodemon": "^3.1.0"
   },
   "dependencies": {
-    "@apidevtools/json-schema-ref-parser": "^11.1.0",
-    "js-yaml": "^4.1.0"
+    "@apidevtools/json-schema-ref-parser": "^11.1.1",
+    "js-yaml": "^4.1.1"
   }
 }
