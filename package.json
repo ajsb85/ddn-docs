@@ -28,7 +28,7 @@
     "@mdx-js/react": "^3.0.0",
     "autoprefixer": "^10.4.16",
     "clsx": "^1.2.1",
-    "dompurify": "^3.1.5",
+    "dompurify": "^3.2.4",
     "graphiql": "^3.0.10",
     "graphql": "^16.8.1",
     "graphql-ws": "^5.14.2",
